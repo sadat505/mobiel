@@ -1,0 +1,15 @@
+D:\semester 2\Mobile Development\projct\Moobile_Project-master\node_modules\expo\node_modules\@expo\cli\build\src\utils\errors.js:154
+    throw error;
+    ^
+
+Error: kill ENOSYS
+    at process.kill (node:internal/process/per_thread:277:13)
+    at process.<anonymous> (D:\semester 2\Mobile Development\projct\Moobile_Project-master\node_modules\2g\dist\2g.js:813:15)
+    at process.wrapper (node:events:639:12)
+    at process.emit (node:events:514:20) {
+  errno: -4054,
+  code: 'ENOSYS',
+  syscall: 'kill'
+}
+
+Node.js v26.13.1
